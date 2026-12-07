@@ -458,7 +458,7 @@ if page == "🎯 Live Passenger Predictor":
     st.subheader("🎯 Live Passenger Satisfaction Simulator")
     st.caption(
         "Sesuaikan profil penumpang dan skor penilaian setiap layanan (skala 1–5, atau 0 jika tidak digunakan). "
-        "Panel hasil di sebelah kanan akan memperbarui skor kepuasan secara instan."
+        "Panel hasil di sebelah kanan akan memperbarui skor kepuasan secara real-time."
     )
 
     presets = {

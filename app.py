@@ -37,7 +37,7 @@ from pipeline_components import (
 # PAGE CONFIGURATION & MODERN ADVANCED DASHBOARD STYLING
 # -----------------------------------------------------------------------------
 st.set_page_config(
-    page_title="AeroPulse AI | Passenger Satisfaction & Live Prediction",
+    page_title="AeroPulse AI - Passenger Satisfaction Intelligence Dashboard",
     page_icon="✈️",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -421,7 +421,7 @@ df_full = load_dataset()
 # -----------------------------------------------------------------------------
 with st.sidebar:
     st.markdown("## ✈️ AeroPulse AI")
-    st.caption("Airline Customer Experience & Predictive Analytics")
+    st.caption("Passenger Satisfaction Intelligence Dashboard")
     st.divider()
 
     page = st.radio(
@@ -435,14 +435,14 @@ with st.sidebar:
     )
 
     st.divider()
-    st.caption("Model Engine: Calibrated HistGradientBoosting + Domain Feature Engineering")
+    st.caption(":copyright: 2026 Miftahul Agtamas Fidyawan")
 
 # Hero Header
 st.markdown(
     """
     <div class="hero-banner">
         <h1>✈️ AeroPulse AI — Passenger Satisfaction Intelligence Dashboard</h1>
-        <p>End-to-End CRISP-DM Analytics, Touchpoint Diagnostics, What-If Simulator & Live Passenger Satisfaction Prediction</p>
+        <p>Dashboard Analytics, Touchpoint Diagnostics, What-If Simulator & Live Passenger Satisfaction Prediction</p>
     </div>
     """,
     unsafe_allow_html=True,

@@ -902,7 +902,7 @@ elif page == "📊 Analytics & Touchpoint Dashboard":
 # PAGE 3: MODEL BENCHMARK (8 MODELS + PCA) & WHAT-IF SIMULATOR
 # =============================================================================
 elif page == "🤖 Model Benchmark & What-If Lab":
-    st.subheader("🤖 Perbandingan 8 Model Klasifikasi (Outlier Clipping + PCA) & Simulasi What-If")
+    st.subheader("🤖 Perbandingan 8 Model Klasifikasi & Simulasi What-If")
 
     run_all = st.checkbox("Jalankan evaluasi perbandingan seluruh 8 model klasifikasi", value=True)
     calibrated_model, best_pipe, X_test, y_test, bench_df = get_trained_models(df_full, run_full_benchmark=run_all)

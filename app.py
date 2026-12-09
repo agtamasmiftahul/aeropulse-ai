@@ -37,7 +37,7 @@ from pipeline_components import (
 # PAGE CONFIGURATION & MODERN ADVANCED DASHBOARD STYLING
 # -----------------------------------------------------------------------------
 st.set_page_config(
-    page_title="AeroPulse AI | Passenger Satisfaction & Live Prediction",
+    page_title="AeroPulse AI - Passenger Satisfaction Intelligence Dashboard",
     page_icon="✈️",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -421,7 +421,7 @@ df_full = load_dataset()
 # -----------------------------------------------------------------------------
 with st.sidebar:
     st.markdown("## ✈️ AeroPulse AI")
-    st.caption("Airline Customer Experience & Predictive Analytics")
+    st.caption("Passenger Satisfaction Intelligence Dashboard")
     st.divider()
 
     page = st.radio(
@@ -435,14 +435,14 @@ with st.sidebar:
     )
 
     st.divider()
-    st.caption("Model Engine: Calibrated HistGradientBoosting + Domain Feature Engineering")
+    st.caption(":copyright: 2026 Miftahul Agtamas Fidyawan")
 
 # Hero Header
 st.markdown(
     """
     <div class="hero-banner">
         <h1>✈️ AeroPulse AI — Passenger Satisfaction Intelligence Dashboard</h1>
-        <p>End-to-End CRISP-DM Analytics, Touchpoint Diagnostics, What-If Simulator & Live Passenger Satisfaction Prediction</p>
+        <p>Dashboard Analytics, Touchpoint Diagnostics, What-If Simulator & Live Passenger Satisfaction Prediction</p>
     </div>
     """,
     unsafe_allow_html=True,
@@ -458,7 +458,7 @@ if page == "🎯 Live Passenger Predictor":
     st.subheader("🎯 Live Passenger Satisfaction Simulator")
     st.caption(
         "Sesuaikan profil penumpang dan skor penilaian setiap layanan (skala 1–5, atau 0 jika tidak digunakan). "
-        "Panel hasil di sebelah kanan akan memperbarui skor kepuasan secara instan."
+        "Panel hasil di sebelah kanan akan memperbarui skor kepuasan secara real-time."
     )
 
     presets = {
@@ -902,7 +902,7 @@ elif page == "📊 Analytics & Touchpoint Dashboard":
 # PAGE 3: MODEL BENCHMARK (8 MODELS + PCA) & WHAT-IF SIMULATOR
 # =============================================================================
 elif page == "🤖 Model Benchmark & What-If Lab":
-    st.subheader("🤖 Perbandingan 8 Model Klasifikasi (Outlier Clipping + PCA) & Simulasi What-If")
+    st.subheader("🤖 Perbandingan 8 Model Klasifikasi & Simulasi What-If")
 
     run_all = st.checkbox("Jalankan evaluasi perbandingan seluruh 8 model klasifikasi", value=True)
     calibrated_model, best_pipe, X_test, y_test, bench_df = get_trained_models(df_full, run_full_benchmark=run_all)
